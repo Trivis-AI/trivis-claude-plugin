@@ -1,7 +1,7 @@
 {
   "name": "trivis",
   "displayName": "Trivis",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Bookkeeping for one company in Trivis: sales invoices, purchase invoices, bank, VAT and reports, with review cards inside the conversation.",
   "author": {
     "name": "Trivis OÜ",
@@ -18,7 +18,7 @@
     "vat",
     "estonia"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./assets/icon-light.png",
   "documentationUrl": "https://trivis.ee/en/mcp",
   "supportUrl": "https://trivis.ee/contact",
   "privacyPolicyUrl": "https://trivis.ee/en/privacy",
